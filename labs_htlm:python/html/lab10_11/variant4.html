@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Взаимодействие с пользователем</title>
+    <style>
+        .form-container {
+            max-width: 300px;
+            margin: 0 auto;
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .input-field {
+            display: block;
+            margin-bottom: 10px;
+            width: 100%;
+            padding: 8px;
+        }
+        .status {
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <input 
+            type="text" 
+            class="input-field" 
+            placeholder="Впишите сюда своё имя" 
+            onfocus="updateStatus()"
+        >
+        <div>
+            <input type="checkbox" id="study" name="like" value="study">
+            <label for="study">Учиться</label><br>
+            <input type="checkbox" id="rest" name="like" value="rest">
+            <label for="rest">Отдыхать</label><br>
+        </div>
+        <button type="button">Отправить</button>
+        <div class="status" id="status"></div>
+    </div>
+
+    <script>
+        function updateStatus() {
+            document.getElementById('status').textContent = 'Впишите сюда своё имя';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Веб-страница с бегущей строкой</title>
+    <style>
+        body {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .container {
+            width: 100%;
+            text-align: center;
+        }
+        .frame {
+            width: 33%;
+            height: 100px;
+            overflow: hidden;
+            position: relative;
+            background: #eef;
+            margin: 5px;
+        }
+        .marquee {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            font-weight: bold;
+            animation: scroll 5s linear infinite;
+        }
+        .marquee2 {
+            animation-name: scroll2;
+        }
+        .marquee3 {
+            animation-name: scroll3;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        @keyframes scroll2 {
+            0% { transform: translateY(100%); }
+            100% { transform: translateY(-100%); }
+        }
+        @keyframes scroll3 {
+            0% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+        .sidebar {
+            width: 33%;
+            padding: 10px;
+            background: #cfc;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>WELCOME</h1>
+    </div>
+    <div class="sidebar">
+        <ul>
+            <li>Battlezone</li>
+            <li>Descent 3</li>
+            <li>Quake 3</li>
+            <li>Hexen 2</li>
+            <li>Unreal 2</li>
+        </ul>
+    </div>
+    <div class="frame">
+        <div class="marquee">Бегущая строка 1</div>
+    </div>
+    <div class="frame">
+        <div class="marquee marquee2">Бегущая строка 2</div>
+    </div>
+    <div class="frame">
+        <div class="marquee marquee3">Бегущая строка 3</div>
+    </div>
+</body>
+</html>

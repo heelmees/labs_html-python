@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map</title>
+</head>
+<body>
+    <h1>Карта 1</h1>
+    <img src="karta1.png" alt="Карта 1" usemap="#kartal">
+    <map name="karta1">
+        <area shape="circle" coords="200,150,100" href="my_index.html" alt="Круг">
+        <area shape="rect" coords="50,300,350,400" href="#top" alt="Прямоугольник">
+    </map>
+
+    <p>Щелкните по кругу, чтобы перейти на вашу страницу. Щелчок по многоугольнику вернет вас на страницу color.html</p>
+
+    <h1>Карта 2</h1>
+    <img src="karta2.png" alt="Карта 2" usemap="#karta2">
+    <map name="karta2">
+        <area shape="poly" coords="60,250,300,250,350,350,10,350" href="color.html" alt="Трапеция">
+    </map>
+
+    <p>Щелкните по прямоугольнику, чтобы вернуться в начало страницы.</p>
+</body>
+</html>

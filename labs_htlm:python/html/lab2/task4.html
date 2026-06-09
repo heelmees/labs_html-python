@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 4. Домашняя страничка Иван Иванов</title>
+    <style>
+        body {
+            background-color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            color: #222;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 25px 35px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+        .header-name {
+            font-family: 'Georgia', serif;
+            text-align: center;
+            font-size: 32px;
+            color: #1e466e;
+            margin-bottom: 5px;
+        }
+        .sub {
+            text-align: center;
+            font-style: italic;
+            font-family: 'Courier New', monospace;
+            font-size: 16px;
+            color: #555;
+        }
+        hr {
+            margin: 20px 0;
+            border: none;
+            height: 2px;
+            background: linear-gradient(to right, #ccc, #888, #ccc);
+        }
+        .section-title {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', sans-serif;
+            font-size: 24px;
+            color: #2c3e50;
+            border-left: 6px solid #ff8c00;
+            padding-left: 15px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+        .info-block {
+            background: #fef9e6;
+            padding: 15px 20px;
+            border-radius: 12px;
+            margin: 15px 0;
+            font-family: 'Verdana', sans-serif;
+            line-height: 1.6;
+        }
+        .info-item {
+            font-size: 18px;
+            margin: 8px 0;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #b64926;
+        }
+        .city-desc {
+            font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+            text-align: justify;
+            background-color: #e8f0fe;
+            padding: 12px 20px;
+            border-radius: 20px;
+        }
+        .friends-list {
+            font-family: 'Courier New', monospace;
+            font-size: 17px;
+            background: #f0f0f0;
+            padding: 10px 20px;
+            border-left: 5px solid #ff8c00;
+            list-style-type: square;
+        }
+        .friends-list li {
+            margin: 8px 0;
+        }
+        .footer {
+            text-align: right;
+            font-family: 'Impact', fantasy;
+            font-size: 14px;
+            letter-spacing: 1px;
+            color: #777;
+            margin-top: 30px;
+            border-top: 1px dashed #aaa;
+            padding-top: 12px;
+        }
+        .center-text {
+            text-align: center;
+        }
+        .right-text {
+            text-align: right;
+        }
+        .big-first {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header-name">
+        Домашняя страничка<br>
+        <span style="font-size: 28px;">Третьяков Ричард</span>
+    </div>
+    <div class="sub">
+        <i>Hello world</i>
+    </div>
+    <hr>
+    <div class="section-title">Личная информация</div>
+    <div class="info-block">
+        <div class="info-item"><span class="highlight">Фамилия:</span> Третьяков</div>
+        <div class="info-item"><span class="highlight">Имя:</span> Ричард</div>
+        <div class="info-item"><span class="highlight">Отчество:</span> Алексеевич</div>
+        <div class="info-item"><span class="highlight">Год рождения:</span> 2005</div>
+        <div class="info-item"><span class="highlight">Город:</span> Калининград</div>
+    </div>
+    <div class="section-title">Образование</div>
+    <div class="info-block" style="background: #eef5e8;">
+        <div class="info-item"><span class="highlight">Учебное заведение:</span>БФУ им. Канта</div>
+        <div class="info-item"><span class="highlight">Специальность:</span>Бизнес-информатика</div>
+        <div class="info-item"><span class="highlight">Группа:</span>2БИ-2</div>
+    </div>
+    <hr>
+    <div class="section-title">Мой город – Калининград</div>
+    <div class="city-desc">
+        <p>Калининград - красивейший город в европейском стиле.</p>
+        <p class="right-text"><i>Люблю этот город!</i></p>
+    </div>
+    <hr>
+    <div class="section-title">👥 Мои друзья</div>
+    <div style="margin-left: 20px;">
+        <ul class="friends-list">
+            <li><strong>Александр Филипповский</strong> — друг детства, знакомы с 3х лет</li>
+            <li><strong>Андрей Салтыков</strong> — одногруппник, знакомы недавно</li>
+        </ul>
+    </div>
+    <p style="font-family: 'Comic Sans MS', cursive; text-align: center; margin-top: 10px;">
+        С друзьями мы часто пьем водку и занимаемся непристойными вещами :)
+    </p>
+    <hr>
+    <div class="section-title">🌟 Мои увлечения</div>
+    <div style="font-family: 'Lucida Console', monospace; background-color: #fdf5e6; padding: 10px 20px; border-radius: 20px; text-align: justify;">
+        Велоспорт<br>
+        Компьютерные игры<br>
+        Гитара<br>
+    </div>
+    <div class="footer">
+        © 2026, Третьяков Ричард | Май хеллоу ворлд
+    </div>
+    
+</div>
+</body>
+</html>

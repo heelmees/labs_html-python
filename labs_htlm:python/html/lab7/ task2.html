@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 2. Создание таблицы по образцу</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid black;
+            text-align: center;
+            vertical-align: middle;
+            padding: 10px;
+        }
+        th {
+            background-color: yellow;
+        }
+        .highlight {
+            background-color: #00BFFF;
+        }
+        .nested {
+            border: 1px solid gray;
+            width: 100%;
+        }
+        .note {
+            background-color: yellow;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Примеры таблиц</h2>
+
+    <!-- Стандартная таблица -->
+    <h3>Стандартная таблица</h3>
+    <table>
+        <tr>
+            <th>Заголовок 1</th>
+            <th>Заголовок 2</th>
+        </tr>
+        <tr>
+            <td>Ячейка 1</td>
+            <td>Ячейка 2</td>
+        </tr>
+        <tr>
+            <td colspan="2">Ячейка 3</td>
+        </tr>
+    </table>
+
+    <!-- Объединение ячеек -->
+    <h3>Объединение ячеек</h3>
+    <table>
+        <tr>
+            <th>Заголовок 1</th>
+            <th>Заголовок 2</th>
+            <th>Заголовок 3</th>
+        </tr>
+        <tr class="highlight">
+            <td colspan="2" rowspan="2">Ячейка 1</td>
+            <td>Ячейка 2</td>
+        </tr>
+        <tr>
+            <td>Ячейка 3</td>
+        </tr>
+        <tr>
+            <td colspan="3">Ячейка 4</td>
+        </tr>
+    </table>
+
+    <!-- Вложенная таблица -->
+    <h3>Вложенная таблица</h3>
+    <table>
+        <tr>
+            <td colspan="4">
+                <table class="nested">
+                    <tr>
+                        <td>Ячейка 1.1.1</td>
+                        <td>Ячейка 1.1.2</td>
+                        <td>Ячейка 1.1.3</td>
+                        <td>Ячейка 1.1.4</td>
+                    </tr>
+                    <tr>
+                        <td>Ячейка 2.1.1</td>
+                        <td>Ячейка 2.1.2</td>
+                        <td colspan="2">Ячейка 2.2</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>Ячейка 3.1.1</td>
+            <td>Ячейка 3.1.2</td>
+            <td>Ячейка 3.3.1</td>
+            <td>Ячейка 3.3.2</td>
+        </tr>
+        <tr>
+            <td>Ячейка 4.1.1</td>
+            <td>Ячейка 4.1.2</td>
+            <td>Ячейка 4.2.1</td>
+            <td>Ячейка 4.2.2</td>
+        </tr>
+        <tr>
+            <td>Ячейка 4.3.1</td>
+            <td>Ячейка 4.3.2</td>
+            <td>Ячейка 4.3.3</td>
+            <td>Ячейка 4.3.4</td>
+        </tr>
+    </table>
+
+    <!-- Табличка -->
+    <h3>Табличка</h3>
+    <div class="note">Петровым 2 звонка</div>
+
+</body>
+</html>
